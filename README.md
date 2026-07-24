@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Gemini Illustration](gemini-svg%20(3).svg)
+
 <!--
 **Xevenst/Xevenst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
