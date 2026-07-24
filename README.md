@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ![Gemini Illustration](gemini-svg%20(3).svg)
 
 <!--
